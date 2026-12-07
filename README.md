@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=hassan42772.hassan42772&left_color=060708&right_color=10b981" alt="visitor badge" />
   <br/><br/>
-  <img src="https://github.com/hassan42772/hassan42772/blob/main/poster.png" alt="Hassan Maqbool Banner" />
+  <img src="https://github.com/hassan42772/hassan42772/blob/main/Futuristic Full-Stack Developer Banner (1).png" alt="Hassan Maqbool Banner" />
 </div>
 
 <h1 align="center">
